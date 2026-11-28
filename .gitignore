@@ -1,3 +1,16 @@
 node_modules/
 .DS_Store
 .claude/settings.local.json
+
+# Local tools and editors
+graphify-out/
+.mcp.json
+.vscode/
+.idea/
+Thumbs.db
+
+# Logs and secrets
+*.log
+npm-debug.log*
+.env
+.env.*
